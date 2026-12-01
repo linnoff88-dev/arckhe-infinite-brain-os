@@ -1,4 +1,4 @@
-[![arckhe-infinite-brain-os — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-infinite-brain-os/)
+[![arckhe-infinite-brain-os — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-infinite-brain-os/guia/index.html)
 
 # Infinite Brain OS
 
