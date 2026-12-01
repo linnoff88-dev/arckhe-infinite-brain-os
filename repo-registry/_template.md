@@ -30,7 +30,7 @@ created: "2026-05-31"
 ## Department Linkage
 
 - Working primary owning department:
-  [<department-slug>](<<your-repos-root>/internal/infinite-brain-os/departments/<department-slug>/INDEX.md>)
+  [<department-slug>](<<your-repos-root>/internal/arckhe-infinite-brain-os/departments/<department-slug>/INDEX.md>)
 - Supporting departments:
   - `<department-slug>`
 - Why these departments touch it:

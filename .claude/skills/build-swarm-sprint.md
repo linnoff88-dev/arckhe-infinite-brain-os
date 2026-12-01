@@ -41,7 +41,7 @@ Use this skill when a task has already been identified as swarm-shaped and needs
 1. Confirm the parent task and project anchor.
 2. Decide whether to reuse an existing sprint pattern or scope a new one.
 3. Create the sprint folder with charter, plan, swarm map, launch sheet, risk policy, gates, current ops, and pickup file.
-4. Put new canonical sprint work under `infinite-brain-os/swarms/Sprints/`, not the
+4. Put new canonical sprint work under `arckhe-infinite-brain-os/swarms/Sprints/`, not the
    legacy standalone `Repos/swarms/` repo, unless the task explicitly needs legacy source-material.
 5. Record the single `parent_task` anchor and additive `cross_refs` on the sprint README metadata.
 6. Define what is canonical versus runtime-only state.

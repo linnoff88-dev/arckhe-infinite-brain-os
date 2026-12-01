@@ -26,7 +26,7 @@ Use this rule file to answer:
 New canonical swarm work lives in:
 
 ```text
-infinite-brain-os/swarms/Sprints/
+arckhe-infinite-brain-os/swarms/Sprints/
 ```
 
 Treat:
