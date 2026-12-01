@@ -1,12 +1,6 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-infinite-brain-os — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-infinite-brain-os/)
 
-﻿# Infinite Brain OS
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# Infinite Brain OS
 
 A git-backed operating system for running a business with AI agents. Plain Markdown and
 YAML, readable by any file-reading agent, owned by you.
@@ -115,10 +109,3 @@ and retire the candle studio when you no longer need the training wheels.
 ## License
 
 MIT. See `LICENSE`. Contributions welcome: see `CONTRIBUTING.md`.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
