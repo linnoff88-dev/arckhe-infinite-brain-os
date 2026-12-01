@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 ﻿# Infinite Brain OS
 
 <div align="center">
