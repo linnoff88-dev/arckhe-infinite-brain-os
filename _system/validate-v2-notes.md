@@ -132,7 +132,7 @@ Remaining broken-wikilink warnings point at genuinely absent targets (for exampl
 
 ### 5. Broken relative markdown links (warning)
 
-For `[text](path.md)` links in `knowledge/` files, the check warns when `path.md` does
+For `[text](https://linnoff88-dev.github.io/arckhe-infinite-brain-os/)` links in `knowledge/` files, the check warns when `https://linnoff88-dev.github.io/arckhe-infinite-brain-os/` does
 not resolve to an existing file. Repo-absolute paths resolve from the repo root;
 relative paths resolve from the linking file's directory. Anchors are stripped before
 resolution. HTTP, HTTPS, `mailto:`, and pure-anchor links are skipped, and only `.md`
